@@ -1,0 +1,5 @@
+This package is a modified fork of dsh-modelscope-pool 0.11.1
+Upstream: https://github.com/Yizutt/dsh-modelscope-pool (MIT, Copyright (c) Yizutt)
+
+The upstream MIT license and copyright notice are retained in LICENSE.
+Local modifications are listed in CHANGES.md and are released under the same MIT terms.
