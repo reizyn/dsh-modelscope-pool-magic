@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>魔搭池（魔改版）· DSH 插件</title>
+<style>
+:root{color-scheme:dark}
+body{margin:0;padding:48px 20px;font:16px/1.7 -apple-system,"Segoe UI",sans-serif;background:#0e1116;color:#d6e0f0}
+main{max-width:720px;margin:0 auto}
+h1{font-size:26px;margin:0 0 6px}
+p.lead{color:#8fa3bf;margin:0 0 28px}
+code,pre{font-family:ui-monospace,Consolas,monospace}
+pre{background:#161b25;border:1px solid #232c3b;border-radius:10px;padding:14px 16px;overflow:auto;font-size:13px}
+a{color:#7aa2ff}
+.row{border-top:1px solid #1e2633;padding:18px 0}
+h2{font-size:16px;margin:0 0 8px;color:#eaf1ff}
+.note{color:#8fa3bf;font-size:13px}
+</style></head><body><main>
+<h1>魔搭池（魔改版）</h1>
+<p class="lead">魔搭多 Key 聚合网关的桌面可见版：剩余魔粒状态条、Key 冷却倒计时、宿主内 Key 管理面板、导入/导出 key。</p>
+
+<div class="row"><h2>1. 直接装包</h2>
+<pre>dsh plugin --profile desktop add reizyn/dsh-modelscope-pool-magic/releases/latest/download/dsh-modelscope-pool-magic-0.11.1-magic.6.tgz</pre>
+<div class="note">也可以 <a href="https://github.com/reizyn/dsh-modelscope-pool-magic/releases">从 Releases 下载 tgz</a>，用 <code>dsh plugin add file:xxx.tgz</code>。</div></div>
+
+<div class="row"><h2>2. 当插件源用</h2>
+<pre>indexes:
+  - https://reizyn.github.io/dsh-modelscope-pool-magic/index.json</pre>
+<div class="note">加进 profile 的 <code>cordis.patch.yml</code> 里的 <code>plugin-market</code> 节点，插件市场里就能看到并装。</div></div>
+
+<div class="row"><h2>3. 源码 / 文档</h2>
+<div class="note"><a href="https://github.com/reizyn/dsh-modelscope-pool-magic">GitHub 仓库</a> ·
+<a href="https://github.com/reizyn/dsh-modelscope-pool-magic/blob/main/README.md">README</a> ·
+<a href="https://github.com/reizyn/dsh-modelscope-pool-magic/blob/main/CHANGES.md">CHANGES</a></div></div>
+</main></body></html>
