@@ -1,0 +1,48 @@
+{
+  "format": 1,
+  "title": {
+    "en": "reizyn DSH plugins",
+    "zh": "reizyn 的 DSH 插件源"
+  },
+  "description": {
+    "en": "Experimental DSH plugins and forks maintained by reizyn.",
+    "zh": "reizyn 维护的 DSH 插件与 fork。"
+  },
+  "plugins": [
+    {
+      "name": "dsh-modelscope-pool-magic",
+      "title": {
+        "en": "ModelScope Pool (magic)",
+        "zh": "魔搭池（魔改版）"
+      },
+      "description": {
+        "en": "ModelScope multi-key gateway with a balance badge, key cool-downs and an in-app key panel.",
+        "zh": "魔搭多 Key 聚合网关：剩余魔粒状态条、Key 冷却倒计时、宿主内 Key 管理面板。"
+      },
+      "author": "reizyn",
+      "homepage": "https://github.com/reizyn/dsh-modelscope-pool-magic#readme",
+      "repository": {
+        "url": "https://github.com/reizyn/dsh-modelscope-pool-magic"
+      },
+      "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9IiMxYjJhNGEiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGQ2YmZlIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjZmUzZmYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIj7msaA8L3RleHQ+PGNpcmNsZSBjeD0iNTIiIGN5PSIxMiIgcj0iNiIgZmlsbD0iIzNkZGM4NCIvPjwvc3ZnPg==",
+      "versions": [
+        {
+          "version": "0.11.1-magic.6",
+          "publishTimestamp": 1797911500,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/reizyn/dsh-modelscope-pool-magic",
+            "commit": "5f7ee92ba8a1c1ba73a39c9b0842b28e570c404d"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          }
+        }
+      ]
+    }
+  ],
+  "metadata": {
+    "generatedAt": "2026-12-22T03:51:40.664Z",
+    "generator": "submit/make-index.mjs"
+  }
+}
