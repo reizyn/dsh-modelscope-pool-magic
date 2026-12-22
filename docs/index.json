@@ -36,9 +36,16 @@
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
+          },
+          "dist": {
+            "tarball": "https://registry.npmjs.org/dsh-modelscope-pool-magic/-/dsh-modelscope-pool-magic-0.11.1-magic.6.tgz",
+            "integrity": "sha512-ztXhtktB2jKagh1CogLCyGoc4xdIiZu68G10HKO8IiH4GzDeigshisdu/dhlm27Ojjl7BJV8AkuyyWLLMFe+wA==",
+            "shasum": "abc4afb915f34c0bca8038b94386ad349b4df8ee",
+            "registry": "https://registry.npmjs.org"
           }
         }
-      ]
+      ],
+      "install": "dsh plugin --profile desktop add dsh-modelscope-pool-magic@0.11.1-magic.6"
     }
   ],
   "metadata": {
