@@ -1,6 +1,6 @@
 {
   "name": "dsh-modelscope-pool-magic",
-  "version": "0.11.1-magic.5",
+  "version": "0.11.1-magic.6",
   "description": "魔搭多 Key 聚合网关（魔改版）：模型不变，Key 遇限流/额度不足/令牌失效自动无感换下一个；新增「每 Key 200 魔粒」折算、最近使用的 Key/模型、桌面端状态条与原生 Key 管理面板。",
   "license": "MIT",
   "author": "Yizutt",
