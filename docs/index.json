@@ -27,29 +27,29 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9IiMxYjJhNGEiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGQ2YmZlIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjZmUzZmYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIj7msaA8L3RleHQ+PGNpcmNsZSBjeD0iNTIiIGN5PSIxMiIgcj0iNiIgZmlsbD0iIzNkZGM4NCIvPjwvc3ZnPg==",
       "versions": [
         {
-          "version": "0.11.1-magic.6",
-          "publishTimestamp": 1797911500,
+          "version": "0.11.1-magic.7",
+          "publishTimestamp": 1797987374,
           "source": {
             "type": "git",
             "url": "https://github.com/reizyn/dsh-modelscope-pool-magic",
-            "commit": "5f7ee92ba8a1c1ba73a39c9b0842b28e570c404d"
+            "commit": "b9c00e04f0e9fa69a5030f353c737e081eb377f3"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
           },
           "dist": {
-            "tarball": "https://registry.npmjs.org/dsh-modelscope-pool-magic/-/dsh-modelscope-pool-magic-0.11.1-magic.6.tgz",
-            "integrity": "sha512-ztXhtktB2jKagh1CogLCyGoc4xdIiZu68G10HKO8IiH4GzDeigshisdu/dhlm27Ojjl7BJV8AkuyyWLLMFe+wA==",
-            "shasum": "abc4afb915f34c0bca8038b94386ad349b4df8ee",
+            "tarball": "https://registry.npmjs.org/dsh-modelscope-pool-magic/-/dsh-modelscope-pool-magic-0.11.1-magic.7.tgz",
+            "integrity": "sha512-jfpWtcuFBvAVdvOw2l1SHm1NOtuWbpISJhnPEfZ5mMTpXCDECWOYfxFqWK7+2VHALI///vhGwI4sgwfSCMZiHg==",
+            "shasum": "883c9b38decd4984b6d37de58e20dddc0ea198cc",
             "registry": "https://registry.npmjs.org"
           }
         }
       ],
-      "install": "dsh plugin --profile desktop add dsh-modelscope-pool-magic@0.11.1-magic.6"
+      "install": "dsh plugin --profile desktop add dsh-modelscope-pool-magic@0.11.1-magic.7"
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-22T03:51:40.664Z",
+    "generatedAt": "2026-12-23T00:56:14.075Z",
     "generator": "submit/make-index.mjs"
   }
 }
