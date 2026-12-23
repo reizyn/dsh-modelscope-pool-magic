@@ -4,6 +4,8 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 [![dsh](https://img.shields.io/badge/dsh-%3E%3D0.3.0--rc.1-4D6BFE.svg)](https://github.com/deepseek-ai/deepseek-harness)
 
+由AI自动生成以下内容
+
 **魔搭（ModelScope）多 Key 聚合网关的「桌面可见」魔改版**：上游把十几个 API Key 拼成一个 OpenAI 兼容接口、遇到限流自动换 Key，这一层逻辑原样保留；本 fork 把它的内部状态搬到桌面上——剩余多少魔粒、这次走的哪把 Key、哪把在冷却，全部落到界面和 JSON 里，并附一个宿主内的 Key 管理面板。
 
 > 上游：[Yizutt/dsh-modelscope-pool](https://github.com/Yizutt/dsh-modelscope-pool)。协议、轮换、失败转移、模型目录都没改，改动集中在 `index.js` / `web.js` / `overlay.js` / `pool.js` / `proxy.js` 的新增段，逐段列在下面。
@@ -31,7 +33,7 @@
 
 上游的问题不是功能不行，是**看不见**：
 
-- 挂了 8 把 Key，哪把在冷却、冷却还剩多久，只有手机 App 里能看到；桌面上什么都看不到。
+- 挂了几 把 Key，哪把在冷却、冷却还剩多久，只有手机 App 里能看到；桌面上什么都看不到。
 - 「这次请求到底走的哪把 Key」只能猜。多 Key 池最需要排障的恰恰是这一条。
 - 想临时禁用一把 Key、加一把新 Key，要掏出手机或者手改 `~/.dsh/modelscope-pool/keys.json`。
 - 额度用光前没有任何提示，第二天早上才发现整池都空了。
