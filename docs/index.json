@@ -28,7 +28,7 @@
       "versions": [
         {
           "version": "0.11.1-magic.8",
-          "publishTimestamp": 1798170609,
+          "publishTimestamp": 1798170758,
           "source": {
             "type": "git",
             "url": "https://github.com/reizyn/dsh-modelscope-pool-magic",
@@ -38,18 +38,20 @@
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
           },
           "dist": {
-            "tarball": "https://registry.npmjs.org/dsh-modelscope-pool-magic/-/dsh-modelscope-pool-magic-0.11.1-magic.7.tgz",
-            "integrity": "sha512-jfpWtcuFBvAVdvOw2l1SHm1NOtuWbpISJhnPEfZ5mMTpXCDECWOYfxFqWK7+2VHALI///vhGwI4sgwfSCMZiHg==",
-            "shasum": "883c9b38decd4984b6d37de58e20dddc0ea198cc",
-            "registry": "https://registry.npmjs.org"
+            "tarball": "https://github.com/reizyn/dsh-modelscope-pool-magic/releases/download/v0.11.1-magic.8/dsh-modelscope-pool-magic-0.11.1-magic.8.tgz",
+            "integrity": "sha512-WTMwwj/P+AlByizj4h6YjMlM0rsi5mEkedkeAoBNhmxXzUE9qSCsH/hM84OR+x5BxRz1VVZTH0igDvmo4tJgkA==",
+            "shasum": "f1ab88c108e4f15a2d08a0c1c2ff0c33fba879a5",
+            "source": "github-release",
+            "npmPending": true
           }
         }
       ],
-      "install": "dsh plugin --profile desktop add dsh-modelscope-pool-magic@0.11.1-magic.7"
+      "install": "dsh plugin --profile desktop add dsh-modelscope-pool-magic@0.11.1-magic.8",
+      "fallbackInstall": "dsh plugin --profile desktop add https://github.com/reizyn/dsh-modelscope-pool-magic/releases/download/v0.11.1-magic.8/dsh-modelscope-pool-magic-0.11.1-magic.8.tgz"
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-25T03:50:09.079Z",
-    "generator": "submit/make-index.mjs"
+    "generatedAt": "2026-12-25T03:52:38.478Z",
+    "generator": "submit/finalize-market.mjs"
   }
 }
