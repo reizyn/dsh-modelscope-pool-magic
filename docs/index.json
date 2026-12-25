@@ -38,11 +38,10 @@
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
           },
           "dist": {
-            "tarball": "https://github.com/reizyn/dsh-modelscope-pool-magic/releases/download/v0.11.1-magic.8/dsh-modelscope-pool-magic-0.11.1-magic.8.tgz",
+            "tarball": "https://registry.npmjs.org/dsh-modelscope-pool-magic/-/dsh-modelscope-pool-magic-0.11.1-magic.8.tgz",
             "integrity": "sha512-WTMwwj/P+AlByizj4h6YjMlM0rsi5mEkedkeAoBNhmxXzUE9qSCsH/hM84OR+x5BxRz1VVZTH0igDvmo4tJgkA==",
             "shasum": "f1ab88c108e4f15a2d08a0c1c2ff0c33fba879a5",
-            "source": "github-release",
-            "npmPending": true
+            "registry": "https://registry.npmjs.org"
           }
         }
       ],
@@ -51,7 +50,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-25T03:52:38.478Z",
+    "generatedAt": "2026-12-25T03:53:07.997Z",
     "generator": "submit/finalize-market.mjs"
   }
 }
