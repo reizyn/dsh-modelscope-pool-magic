@@ -27,12 +27,12 @@
       "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PGNpcmNsZSBjeD0iMzIiIGN5PSIzMiIgcj0iMzAiIGZpbGw9IiMxYjJhNGEiLz48Y2lyY2xlIGN4PSIzMiIgY3k9IjMyIiByPSIzMCIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjNGQ2YmZlIiBzdHJva2Utd2lkdGg9IjMiLz48dGV4dCB4PSIzMiIgeT0iNDMiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZpbGw9IiNjZmUzZmYiIGZvbnQtc2l6ZT0iMzAiIGZvbnQtZmFtaWx5PSJzYW5zLXNlcmlmIiBmb250LXdlaWdodD0iNzAwIj7msaA8L3RleHQ+PGNpcmNsZSBjeD0iNTIiIGN5PSIxMiIgcj0iNiIgZmlsbD0iIzNkZGM4NCIvPjwvc3ZnPg==",
       "versions": [
         {
-          "version": "0.11.1-magic.7",
-          "publishTimestamp": 1797987374,
+          "version": "0.11.1-magic.8",
+          "publishTimestamp": 1798170609,
           "source": {
             "type": "git",
             "url": "https://github.com/reizyn/dsh-modelscope-pool-magic",
-            "commit": "b9c00e04f0e9fa69a5030f353c737e081eb377f3"
+            "commit": "693221a2edb95b969ed19b122afc4c61b6d92d5f"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.1 <0.4.0-0"
@@ -49,7 +49,7 @@
     }
   ],
   "metadata": {
-    "generatedAt": "2026-12-23T00:56:14.075Z",
+    "generatedAt": "2026-12-25T03:50:09.079Z",
     "generator": "submit/make-index.mjs"
   }
 }
